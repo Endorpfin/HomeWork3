@@ -4,18 +4,19 @@ public class Main {
     public static void main(String[] args)
     {
         //#1
-            int i = 2;
-            byte b = 3;
-            short s = 4;
-            long l = 5;
-            float f = 6f;
-            double d = 7;
-            System.out.println("Значение переменной с типом i равно " + i +
-                    " Значение переменной с типом b равно " + b +
-                    " Значение переменной с типом s равно " + s +
-                    " Значение переменной с типом l равно " + l +
-                    " Значение переменной с типом f равно " + f +
-                    " Значение переменной с типом d равно " + d);
+        int i = 2;
+        byte b = 3;
+        short s = 4;
+        long l = 5;
+        float f = 6f;
+        double d = 7;
+        System.out.println("Значение переменной с типом i равно " + i);
+        System.out.println(" Значение переменной с типом b равно " + b);
+        System.out.println(" Значение переменной с типом s равно " + s);
+        System.out.println(" Значение переменной с типом l равно " + l);
+        System.out.println(" Значение переменной с типом f равно " + f);
+        System.out.println(" Значение переменной с типом d равно " + d);
+
             //#2
         float ff = 27.12f;
         long ll = 987678965549L;
@@ -28,22 +29,25 @@ public class Main {
                 + " z " + bb);
 
         //#3
-        byte LP = 23;
-        byte AS = 27;
-        byte EA = 30;
-        int general = LP + AS + EA;
+        byte lydmilaPavlovna = 23;
+        byte annaSergeevna = 27;
+        byte ekaterinaAndreevna = 30;
+        int general = lydmilaPavlovna + annaSergeevna + ekaterinaAndreevna;
         short sheet = 480;
         int studentSheet = sheet / general;
-        System.out.println(studentSheet);
+        System.out.println("На каждого ученика рассчитано " + studentSheet + " листов бумаги");
 
         //#4
         byte efficiency = 16; //производительность за 2 минуты
-        int productivityMinute = efficiency / 2;
-        int productivityHour = productivityMinute * 60;
-        long productivityDay = productivityHour * 24;
-        long productivityMonth = productivityDay * 30;
-        int productivityMinute20 = productivityHour / 3;
-        long productivityDay3 = productivityDay * 3;
+        byte minute = 1;
+        int hour = minute * 60;
+        int day = hour * 24;
+        int month = day * 30;
+        int productivityMinute = efficiency / (minute * 2);
+        long productivityDay = productivityMinute * day;
+        long productivityMonth = productivityMinute * month;
+        int productivityMinute20 = productivityMinute * 20;
+        long productivityDay3 = productivityDay * day;
         System.out.println("За 20 минут машина произвела " + productivityMinute20 + " штук бутылок");
         System.out.println("За сутки машина произвела " + productivityDay + " штук бутылок");
         System.out.println("За 3 дня машина произвела " + productivityDay3 + " штук бутылок");
