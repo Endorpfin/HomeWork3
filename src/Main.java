@@ -18,15 +18,20 @@ public class Main {
         System.out.println(" Значение переменной с типом d равно " + d);
 
             //#2
-        float ff = 27.12f;
-        long ll = 987678965549L;
-        float fff = 2.786f;
-        short ss = 569;
-        short sss = -159;
-        short ssss = 27897;
-        byte bb = 67;
-        System.out.println(ff + " z "+ ll + " Z " + fff + " Z " + ss + " z " + sss + " z " + ssss
-                + " z " + bb);
+        float a = 27.12f;
+        long a1 = 987678965549L;
+        float a2 = 2.786f;
+        short a3 = 569;
+        short a4 = -159;
+        short a5 = 27897;
+        byte a6 = 67;
+        System.out.println(a);
+        System.out.println(a1);
+        System.out.println(a2);
+        System.out.println(a3);
+        System.out.println(a4);
+        System.out.println(a5);
+        System.out.println(a6);
 
         //#3
         byte lydmilaPavlovna = 23;
@@ -43,11 +48,11 @@ public class Main {
         int hour = minute * 60;
         int day = hour * 24;
         int month = day * 30;
-        int productivityMinute = efficiency / (minute * 2);
+        int productivityMinute = efficiency / 2;
         long productivityDay = productivityMinute * day;
         long productivityMonth = productivityMinute * month;
         int productivityMinute20 = productivityMinute * 20;
-        long productivityDay3 = productivityDay * day;
+        long productivityDay3 = productivityDay * 3;
         System.out.println("За 20 минут машина произвела " + productivityMinute20 + " штук бутылок");
         System.out.println("За сутки машина произвела " + productivityDay + " штук бутылок");
         System.out.println("За 3 дня машина произвела " + productivityDay3 + " штук бутылок");
